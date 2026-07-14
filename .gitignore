@@ -1,0 +1,49 @@
+# Binaries and build output
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Generated code (regenerate via `make proto`)
+/gen/
+
+# Go build/test cache
+*.prof
+
+# Dependency directories
+vendor/
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Config overrides (keep configs/config.yaml as a template, ignore local overrides)
+configs/*.local.yaml
+configs/local.yaml
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yaml
+
+# Logs
+*.log
+
+# Coverage
+coverage.out
+coverage.html
